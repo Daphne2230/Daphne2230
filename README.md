@@ -1,4 +1,4 @@
-##_Hi my name is Daphne_
+## _Hi my name is Daphne 🌱_
 
 <!--
 **Daphne2230/Daphne2230** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
